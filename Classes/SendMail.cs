@@ -15,10 +15,10 @@ namespace REGIN.Classes
             var smtpClient = new SmtpClient("smtp.yandex.ru")
             {
                 Port = 587,
-                Credentials = new NetworkCredential("Lunch418@yandex.ru", "nxacsnitrtptxien"),
+                Credentials = new NetworkCredential("andrushizy@yandex.ru", "sstwcplejwjlcdls"),
                 EnableSsl = true,
             };
-            smtpClient.Send("Lunch418@yandex.ru", To, "Практика", Message);
+            smtpClient.Send("andrushizy@yandex.ru", To, "Практика", Message);
         }
     }
 }

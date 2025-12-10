@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using Imaging = Aspose.Imaging;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -14,10 +15,11 @@ using System.Windows.Input;
 using System.Windows.Interop;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
-using System.Windows.Media.Imaging;
+
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using static REGIN.Classes.User;
+using System.Windows.Media.Imaging;
 
 namespace REGIN.Pages
 {
@@ -174,5 +176,4 @@ namespace REGIN.Pages
         private void OpenLogin(object sender, MouseButtonEventArgs e) => MainWindow.mainWindow.OpenPage(new Login());
     }
 }
-    }
-}
+  

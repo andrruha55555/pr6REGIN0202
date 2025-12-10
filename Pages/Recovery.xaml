@@ -20,7 +20,7 @@
     <Grid>
         <materialDesign:Card Height="345" VerticalAlignment="Center" HorizontalAlignment="Center" Width="308">
             <Grid>
-                <Image x:Name="IUser" HorizontalAlignment="Center" Height="100" Margin="32" VerticalAlignment="Top" Width="100" Source="/Images/ic-user.png">
+                <Image x:Name="IUser" HorizontalAlignment="Center" Height="100" Margin="32" VerticalAlignment="Top" Width="100" Source="\Images\ic_user.png">
                     <Image.Clip>
                         <EllipseGeometry RadiusX="50" RadiusY="50" Center="50,50"/>
                     </Image.Clip>
@@ -29,6 +29,7 @@
                 <Label Content="Enter login:" Margin="10,161,10,0" VerticalAlignment="Top"/>
                 <TextBox x:Name="TbLogin" Height="23" Margin="10,185,10,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" KeyUp="SetLogin" LostFocus="SetLogin"/>
                 <uc:ElementCapture x:Name="Capture" HorizontalAlignment="Center" Width="280" Margin="10,213,18,0" Height="100" VerticalAlignment="Top"/>
+                
                 <Label Content="Back" Margin="10,318,10,0" VerticalAlignment="Top" Foreground="#FF673AB7" FontSize="10" MouseDown="OpenLogin"/>
             </Grid>
         </materialDesign:Card>
